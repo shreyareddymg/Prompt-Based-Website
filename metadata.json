@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Uttsava - Community Event Hub",
+  "description": "A vibrant community platform for managing local events, skill-sharing, and neighborly collaboration.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
